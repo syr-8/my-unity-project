@@ -1,0 +1,29 @@
+ManifestFileVersion: 0
+CRC: 2158298648
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ced92e12a0a6370048804feac1664e6c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: f267fd2d8bcb1179236b6179ac5313bc
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/GameData/UI/UI3/equip_bg_00.png
+- Assets/GameData/UI/UI3/equip10001.png
+- Assets/GameData/UI/UI3/equip10022.png
+- Assets/GameData/UI/UI3/equip10012.png
+- Assets/GameData/UI/UI3/equip10021.png
+- Assets/GameData/UI/UI3/equip_bg.png
+- Assets/GameData/UI/UI3/equip10002.png
+- Assets/GameData/UI/UI3/equip10003.png
+- Assets/GameData/UI/UI3/equip10023.png
+- Assets/GameData/UI/UI3/equip10011.png
+- Assets/GameData/UI/UI3/equip10013.png
+Dependencies: []

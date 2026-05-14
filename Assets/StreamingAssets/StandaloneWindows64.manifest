@@ -1,0 +1,37 @@
+ManifestFileVersion: 0
+CRC: 3935028136
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: ui1
+      Dependencies: {}
+    Info_1:
+      Name: ui2
+      Dependencies: {}
+    Info_2:
+      Name: ui3
+      Dependencies: {}
+    Info_3:
+      Name: cfx3_lightglow_a_air (orange)
+      Dependencies: {}
+    Info_4:
+      Name: cube
+      Dependencies: {}
+    Info_5:
+      Name: dk
+      Dependencies:
+        Dependency_0: cfx3_lightglow_a_air (orange)
+    Info_6:
+      Name: sphere
+      Dependencies: {}
+    Info_7:
+      Name: citypanel
+      Dependencies:
+        Dependency_0: ui1
+    Info_8:
+      Name: loginpanel
+      Dependencies:
+        Dependency_0: ui1
+    Info_9:
+      Name: assetbundleconfig
+      Dependencies: {}

@@ -1,0 +1,46 @@
+ManifestFileVersion: 0
+CRC: 972049028
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6a7695dba66e31daf4fbea97736a5557
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: e7aaa6ed5dd81031003ef55d49d94c3e
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/GameData/Prefabs/Model/DK.prefab
+- "Assets/GameData/Modle/\u5200\u5BA2/Materials/Daoke_M_Hair.tga"
+- "Assets/GameData/Modle/\u5200\u5BA2/Materials/Daoke_M_Weapon.tga"
+- "Assets/GameData/Modle/\u5200\u5BA2/Materials/Daoke_M_Weapon.mat"
+- "Assets/GameData/Modle/\u5200\u5BA2/Hero_Samurai@Skin.FBX"
+- "Assets/GameData/Modle/\u5200\u5BA2/Materials/Daoke_M_Hair.mat"
+Dependencies:
+- E:/Project/TESTResSSSS/Assets/../AssetBundle/StandaloneWindows64/cfx3_lightglow_a_air
+  (orange)

@@ -1,0 +1,32 @@
+ManifestFileVersion: 0
+CRC: 2012330557
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: d48a33c2572af7df8c042b1409dd9401
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 0d677c6dec2405a43fe6dd294cca7c3e
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 687078895
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- "Assets/GameData/UI/UI2/QQ\u622A\u56FE20230426155308.png"
+- Assets/GameData/UI/UI2/fight1008.png
+- Assets/GameData/UI/UI2/fight1004.png
+- Assets/GameData/UI/UI2/fight1010.png
+- Assets/GameData/UI/UI2/TestAtlas.spriteatlas
+- Assets/GameData/UI/UI2/fight1005.png
+- Assets/GameData/UI/UI2/fight1007.png
+- Assets/GameData/UI/UI2/fight1009.png
+- Assets/GameData/UI/UI2/fight1006.png
+- Assets/GameData/UI/UI2/fight1012.png
+- Assets/GameData/UI/UI2/fight1003.png
+- Assets/GameData/UI/UI2/fight1011.png
+Dependencies: []

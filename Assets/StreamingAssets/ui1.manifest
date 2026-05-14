@@ -1,0 +1,56 @@
+ManifestFileVersion: 0
+CRC: 2757461048
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: db3e1ae4892bb03d61944fa0ef7f8311
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 0d677c6dec2405a43fe6dd294cca7c3e
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 687078895
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/GameData/UI/UI/botBag.png
+- Assets/GameData/UI/UI/botshop.png
+- Assets/GameData/UI/UI/world_ico_main.png
+- Assets/GameData/UI/UI/fight1008.png
+- Assets/GameData/UI/UI/main_ico_fri.png
+- Assets/GameData/UI/UI/pass.png
+- Assets/GameData/UI/UI/main_ico_character.png
+- Assets/GameData/UI/UI/botbtnBG.png
+- Assets/GameData/UI/UI/main_img_dungeon.png
+- Assets/GameData/UI/UI/main_img_worldstoryprogressbg.png
+- Assets/GameData/UI/UI/main_ico_jiban.png
+- Assets/GameData/UI/UI/main_ico_bag.png
+- Assets/GameData/UI/UI/main_ico_collect.png
+- Assets/GameData/UI/UI/icon_email.png
+- Assets/GameData/UI/UI/campaign2.png
+- Assets/GameData/UI/UI/main_ico_set.png
+- Assets/GameData/UI/UI/main_ico_explore.png
+- Assets/GameData/UI/UI/main_signin_btn.png
+- Assets/GameData/UI/UI/main_ico_zhujue.png
+- Assets/GameData/UI/UI/main_img_pray.png
+- Assets/GameData/UI/UI/main_ico_paiqian.png
+- Assets/GameData/UI/UI/main_img_gameplaytitlebg.png
+- Assets/GameData/UI/UI/botcollect.png
+- Assets/GameData/UI/UI/main_img_iconbg.png
+- Assets/GameData/UI/UI/botGuild.png
+- Assets/GameData/UI/UI/botmaincharacter.png
+- Assets/GameData/UI/UI/Main.spriteatlas
+- Assets/GameData/UI/UI/main_img_chatfribg.png
+- Assets/GameData/UI/UI/icon_setting.png
+- Assets/GameData/UI/UI/main_img_pvp.png
+- Assets/GameData/UI/UI/botPawn.png
+- Assets/GameData/UI/UI/main_img_exchangebg.png
+- Assets/GameData/UI/UI/main_ico_exchange.png
+- Assets/GameData/UI/UI/world_ico_changechar.png
+- Assets/GameData/UI/UI/main_img_world.png
+- Assets/GameData/UI/UI/merchandiseBG.png
+Dependencies: []

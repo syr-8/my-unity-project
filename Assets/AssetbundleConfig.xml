@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AssetBundleConfig xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ABList Path="Assets/GameData/Prefabs/Effect/CFX3_LightGlow_A_Air (Orange).prefab" Crc="1183094591" ABName="cfx3_lightglow_a_air (orange)" AssetName="CFX3_LightGlow_A_Air (Orange).prefab" />
+  <ABList Path="Assets/GameData/Prefabs/Model/Cube.prefab" Crc="59952719" ABName="cube" AssetName="Cube.prefab" />
+  <ABList Path="Assets/GameData/Data/HotFix/HotFix.dll.bytes" Crc="2368320480" ABName="dil" AssetName="HotFix.dll.bytes" />
+  <ABList Path="Assets/GameData/Prefabs/Model/DK.prefab" Crc="1000278920" ABName="dk" AssetName="DK.prefab">
+    <ABDependce>cfx3_lightglow_a_air (orange)</ABDependce>
+  </ABList>
+  <ABList Path="Assets/GameData/Prefabs/Model/Sphere.prefab" Crc="1374547395" ABName="sphere" AssetName="Sphere.prefab" />
+  <ABList Path="Assets/GameData/Prefabs/UI/TempWindow.prefab" Crc="293727476" ABName="tempwindow" AssetName="TempWindow.prefab" />
+  <ABList Path="Assets/GameData/UI/UI/botBag.png" Crc="2720724615" ABName="ui1" AssetName="botBag.png" />
+  <ABList Path="Assets/GameData/UI/UI/botbtnBG.png" Crc="2216027618" ABName="ui1" AssetName="botbtnBG.png" />
+  <ABList Path="Assets/GameData/UI/UI/botcollect.png" Crc="2508858515" ABName="ui1" AssetName="botcollect.png" />
+  <ABList Path="Assets/GameData/UI/UI/botGuild.png" Crc="4273548684" ABName="ui1" AssetName="botGuild.png" />
+  <ABList Path="Assets/GameData/UI/UI/botmaincharacter.png" Crc="3907750704" ABName="ui1" AssetName="botmaincharacter.png" />
+  <ABList Path="Assets/GameData/UI/UI/botPawn.png" Crc="4223206949" ABName="ui1" AssetName="botPawn.png" />
+  <ABList Path="Assets/GameData/UI/UI/botshop.png" Crc="697143126" ABName="ui1" AssetName="botshop.png" />
+  <ABList Path="Assets/GameData/UI/UI/campaign2.png" Crc="2501859076" ABName="ui1" AssetName="campaign2.png" />
+  <ABList Path="Assets/GameData/UI/UI/fight1008.png" Crc="2721595939" ABName="ui1" AssetName="fight1008.png" />
+  <ABList Path="Assets/GameData/UI/UI/icon_email.png" Crc="4222111163" ABName="ui1" AssetName="icon_email.png" />
+  <ABList Path="Assets/GameData/UI/UI/icon_setting.png" Crc="1066270706" ABName="ui1" AssetName="icon_setting.png" />
+  <ABList Path="Assets/GameData/UI/UI/Main.spriteatlas" Crc="2303421797" ABName="ui1" AssetName="Main.spriteatlas" />
+  <ABList Path="Assets/GameData/UI/UI/main_ico_bag.png" Crc="2204623321" ABName="ui1" AssetName="main_ico_bag.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_ico_character.png" Crc="1316015520" ABName="ui1" AssetName="main_ico_character.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_ico_collect.png" Crc="672352054" ABName="ui1" AssetName="main_ico_collect.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_ico_exchange.png" Crc="2835732596" ABName="ui1" AssetName="main_ico_exchange.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_ico_explore.png" Crc="2119866051" ABName="ui1" AssetName="main_ico_explore.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_ico_fri.png" Crc="1297746846" ABName="ui1" AssetName="main_ico_fri.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_ico_jiban.png" Crc="1998611818" ABName="ui1" AssetName="main_ico_jiban.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_ico_paiqian.png" Crc="216002726" ABName="ui1" AssetName="main_ico_paiqian.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_ico_set.png" Crc="4263500263" ABName="ui1" AssetName="main_ico_set.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_ico_zhujue.png" Crc="1123196052" ABName="ui1" AssetName="main_ico_zhujue.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_img_chatfribg.png" Crc="3407417075" ABName="ui1" AssetName="main_img_chatfribg.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_img_dungeon.png" Crc="2385690353" ABName="ui1" AssetName="main_img_dungeon.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_img_exchangebg.png" Crc="2956649640" ABName="ui1" AssetName="main_img_exchangebg.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_img_gameplaytitlebg.png" Crc="2628092310" ABName="ui1" AssetName="main_img_gameplaytitlebg.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_img_iconbg.png" Crc="2381523551" ABName="ui1" AssetName="main_img_iconbg.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_img_pray.png" Crc="1737715828" ABName="ui1" AssetName="main_img_pray.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_img_pvp.png" Crc="438601508" ABName="ui1" AssetName="main_img_pvp.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_img_world.png" Crc="784493601" ABName="ui1" AssetName="main_img_world.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_img_worldstoryprogressbg.png" Crc="2669823191" ABName="ui1" AssetName="main_img_worldstoryprogressbg.png" />
+  <ABList Path="Assets/GameData/UI/UI/main_signin_btn.png" Crc="2073456459" ABName="ui1" AssetName="main_signin_btn.png" />
+  <ABList Path="Assets/GameData/UI/UI/merchandiseBG.png" Crc="2129221654" ABName="ui1" AssetName="merchandiseBG.png" />
+  <ABList Path="Assets/GameData/UI/UI/pass.png" Crc="371631544" ABName="ui1" AssetName="pass.png" />
+  <ABList Path="Assets/GameData/UI/UI/ui1" Crc="1377321976" ABName="ui1" AssetName="ui1" />
+  <ABList Path="Assets/GameData/UI/UI/world_ico_changechar.png" Crc="2029098199" ABName="ui1" AssetName="world_ico_changechar.png" />
+  <ABList Path="Assets/GameData/UI/UI/world_ico_main.png" Crc="3902998139" ABName="ui1" AssetName="world_ico_main.png" />
+  <ABList Path="Assets/GameData/UI/UI2/fight1003.png" Crc="1419640341" ABName="ui2" AssetName="fight1003.png" />
+  <ABList Path="Assets/GameData/UI/UI2/fight1004.png" Crc="3871154693" ABName="ui2" AssetName="fight1004.png" />
+  <ABList Path="Assets/GameData/UI/UI2/fight1005.png" Crc="3688696757" ABName="ui2" AssetName="fight1005.png" />
+  <ABList Path="Assets/GameData/UI/UI2/fight1006.png" Crc="2625466725" ABName="ui2" AssetName="fight1006.png" />
+  <ABList Path="Assets/GameData/UI/UI2/fight1007.png" Crc="2703055061" ABName="ui2" AssetName="fight1007.png" />
+  <ABList Path="Assets/GameData/UI/UI2/fight1008.png" Crc="592301828" ABName="ui2" AssetName="fight1008.png" />
+  <ABList Path="Assets/GameData/UI/UI2/fight1009.png" Crc="506324660" ABName="ui2" AssetName="fight1009.png" />
+  <ABList Path="Assets/GameData/UI/UI2/fight1010.png" Crc="3630258016" ABName="ui2" AssetName="fight1010.png" />
+  <ABList Path="Assets/GameData/UI/UI2/fight1011.png" Crc="3842080464" ABName="ui2" AssetName="fight1011.png" />
+  <ABList Path="Assets/GameData/UI/UI2/fight1012.png" Crc="2728461312" ABName="ui2" AssetName="fight1012.png" />
+  <ABList Path="Assets/GameData/UI/UI2/QQ截图20230426155308.png" Crc="2759646143" ABName="ui2" AssetName="QQ截图20230426155308.png" />
+  <ABList Path="Assets/GameData/UI/UI2/TestAtlas.spriteatlas" Crc="35876650" ABName="ui2" AssetName="TestAtlas.spriteatlas" />
+  <ABList Path="Assets/GameData/UI/UI3/equip10001.png" Crc="4036661272" ABName="ui3" AssetName="equip10001.png" />
+  <ABList Path="Assets/GameData/UI/UI3/equip10002.png" Crc="3074091720" ABName="ui3" AssetName="equip10002.png" />
+  <ABList Path="Assets/GameData/UI/UI3/equip10003.png" Crc="2321204088" ABName="ui3" AssetName="equip10003.png" />
+  <ABList Path="Assets/GameData/UI/UI3/equip10011.png" Crc="1002849213" ABName="ui3" AssetName="equip10011.png" />
+  <ABList Path="Assets/GameData/UI/UI3/equip10012.png" Crc="2087074157" ABName="ui3" AssetName="equip10012.png" />
+  <ABList Path="Assets/GameData/UI/UI3/equip10013.png" Crc="1090916573" ABName="ui3" AssetName="equip10013.png" />
+  <ABList Path="Assets/GameData/UI/UI3/equip10021.png" Crc="3176280339" ABName="ui3" AssetName="equip10021.png" />
+  <ABList Path="Assets/GameData/UI/UI3/equip10022.png" Crc="4210183107" ABName="ui3" AssetName="equip10022.png" />
+  <ABList Path="Assets/GameData/UI/UI3/equip10023.png" Crc="3348259443" ABName="ui3" AssetName="equip10023.png" />
+  <ABList Path="Assets/GameData/UI/UI3/equip_bg.png" Crc="2067634127" ABName="ui3" AssetName="equip_bg.png" />
+  <ABList Path="Assets/GameData/UI/UI3/equip_bg_00.png" Crc="1543189940" ABName="ui3" AssetName="equip_bg_00.png" />
+</AssetBundleConfig>

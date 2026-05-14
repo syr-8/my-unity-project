@@ -1,0 +1,17 @@
+ManifestFileVersion: 0
+CRC: 3358824555
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9b4c15ec980110053900372c3a2fe3f5
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/GameData/Data/ABData/AssetBundleConfig.bytes
+Dependencies: []

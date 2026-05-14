@@ -1,0 +1,180 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Main
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 555acfbeb9b0d6240bfce5e5d02164d1, type: 3}
+    - {fileID: 2800000, guid: b81c4b267d617c84abf50384bc8831f4, type: 3}
+    - {fileID: 2800000, guid: 990bd1a3a24f9864daa7edb049bd4ab1, type: 3}
+    - {fileID: 2800000, guid: b026f7647db4eba4ca024a84e0f2d85b, type: 3}
+    - {fileID: 2800000, guid: e6ce38815aada0c4cb1ecdb37311b752, type: 3}
+    - {fileID: 2800000, guid: 9ca36193b8194524c9c34ec69bd3523e, type: 3}
+    - {fileID: 2800000, guid: 82b8f5e8da5593a43b60106854b7968b, type: 3}
+    - {fileID: 2800000, guid: b32502fe58808914fbfe0a361903edb0, type: 3}
+    - {fileID: 2800000, guid: 4960f93e4d8222749aa8ca18799d7aae, type: 3}
+    - {fileID: 2800000, guid: 8699e390abe03a84f80ed4b67890b9d6, type: 3}
+    - {fileID: 2800000, guid: 3da9f0e74a9786d4fb018f5fb1607efd, type: 3}
+    - {fileID: 2800000, guid: fe70e550e3a47f142a30fe16c9c04330, type: 3}
+    - {fileID: 2800000, guid: 6f846e9599e92f7429adf76186499c8d, type: 3}
+    - {fileID: 2800000, guid: efe72bbf498b55b4e89e2cb245d87d5a, type: 3}
+    - {fileID: 2800000, guid: 45a20651f76ad4e498c6446cb8d0290f, type: 3}
+    - {fileID: 2800000, guid: d49a0fa8e375d8b4d8d81c7994c5064e, type: 3}
+    - {fileID: 2800000, guid: 07173d07bbdcbaa4fb827f1874467526, type: 3}
+    - {fileID: 2800000, guid: 1765b2e113e45d745bd75e091dea391d, type: 3}
+    - {fileID: 2800000, guid: 1249fef4af3380b408f50fe010005313, type: 3}
+    - {fileID: 2800000, guid: a5be825a358b4e64faa00c0295fb70e2, type: 3}
+    - {fileID: 2800000, guid: df8a2b4285da8ca4a8f90aea1f0d731d, type: 3}
+    - {fileID: 2800000, guid: 3f95a1c347a4947458f7d97b9b956378, type: 3}
+    - {fileID: 2800000, guid: 5de101c85457eef43a163e037dafb5d8, type: 3}
+    - {fileID: 2800000, guid: ef0cd414d9ffcc84fb99425a9919809c, type: 3}
+    - {fileID: 2800000, guid: 950fe15854d7fa149b741900073bd589, type: 3}
+    - {fileID: 2800000, guid: 59f991271a8aba740bc6219dc6925e08, type: 3}
+    - {fileID: 2800000, guid: 01551120b48689c44b5c5e4130338ca5, type: 3}
+    - {fileID: 2800000, guid: 1c5b0caf6d5b9e346a244d601edf0e2e, type: 3}
+    - {fileID: 2800000, guid: d4f70bed57a7c41489806c4ef691c7a5, type: 3}
+    - {fileID: 2800000, guid: 9d5aedf1b2d68dd409da709ba11060ea, type: 3}
+    - {fileID: 2800000, guid: 04b43dec01993db4f98f034415644460, type: 3}
+    - {fileID: 2800000, guid: 932ef3602e00d2e44841f443b10f006d, type: 3}
+    - {fileID: 2800000, guid: 0fe2a71eef7e8934b804c25c496b6531, type: 3}
+    - {fileID: 2800000, guid: 74303fa3f87788144a3a9735628c85a8, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 01551120b48689c44b5c5e4130338ca5: 21300000
+    - fe70e550e3a47f142a30fe16c9c04330: 21300000
+    - 932ef3602e00d2e44841f443b10f006d: 21300000
+    - 8699e390abe03a84f80ed4b67890b9d6: 21300000
+    - 45a20651f76ad4e498c6446cb8d0290f: 21300000
+    - e6ce38815aada0c4cb1ecdb37311b752: 21300000
+    - 1765b2e113e45d745bd75e091dea391d: 21300000
+    - 9d5aedf1b2d68dd409da709ba11060ea: 21300000
+    - df8a2b4285da8ca4a8f90aea1f0d731d: 21300000
+    - 9ca36193b8194524c9c34ec69bd3523e: 21300000
+    - 990bd1a3a24f9864daa7edb049bd4ab1: 21300000
+    - 74303fa3f87788144a3a9735628c85a8: 21300000
+    - 3f95a1c347a4947458f7d97b9b956378: 21300000
+    - ef0cd414d9ffcc84fb99425a9919809c: 21300000
+    - b026f7647db4eba4ca024a84e0f2d85b: 21300000
+    - 1249fef4af3380b408f50fe010005313: 21300000
+    - 6f846e9599e92f7429adf76186499c8d: 21300000
+    - b81c4b267d617c84abf50384bc8831f4: 21300000
+    - 07173d07bbdcbaa4fb827f1874467526: 21300000
+    - 59f991271a8aba740bc6219dc6925e08: 21300000
+    - 3da9f0e74a9786d4fb018f5fb1607efd: 21300000
+    - 950fe15854d7fa149b741900073bd589: 21300000
+    - d49a0fa8e375d8b4d8d81c7994c5064e: 21300000
+    - 5de101c85457eef43a163e037dafb5d8: 21300000
+    - 82b8f5e8da5593a43b60106854b7968b: 21300000
+    - a5be825a358b4e64faa00c0295fb70e2: 21300000
+    - 04b43dec01993db4f98f034415644460: 21300000
+    - d4f70bed57a7c41489806c4ef691c7a5: 21300000
+    - 0fe2a71eef7e8934b804c25c496b6531: 21300000
+    - 4960f93e4d8222749aa8ca18799d7aae: 21300000
+    - 555acfbeb9b0d6240bfce5e5d02164d1: 21300000
+    - b32502fe58808914fbfe0a361903edb0: 21300000
+    - 1c5b0caf6d5b9e346a244d601edf0e2e: 21300000
+    - efe72bbf498b55b4e89e2cb245d87d5a: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 01551120b48689c44b5c5e4130338ca5, type: 3}
+  - {fileID: 21300000, guid: fe70e550e3a47f142a30fe16c9c04330, type: 3}
+  - {fileID: 21300000, guid: 932ef3602e00d2e44841f443b10f006d, type: 3}
+  - {fileID: 21300000, guid: 8699e390abe03a84f80ed4b67890b9d6, type: 3}
+  - {fileID: 21300000, guid: 45a20651f76ad4e498c6446cb8d0290f, type: 3}
+  - {fileID: 21300000, guid: e6ce38815aada0c4cb1ecdb37311b752, type: 3}
+  - {fileID: 21300000, guid: 1765b2e113e45d745bd75e091dea391d, type: 3}
+  - {fileID: 21300000, guid: 9d5aedf1b2d68dd409da709ba11060ea, type: 3}
+  - {fileID: 21300000, guid: df8a2b4285da8ca4a8f90aea1f0d731d, type: 3}
+  - {fileID: 21300000, guid: 9ca36193b8194524c9c34ec69bd3523e, type: 3}
+  - {fileID: 21300000, guid: 990bd1a3a24f9864daa7edb049bd4ab1, type: 3}
+  - {fileID: 21300000, guid: 74303fa3f87788144a3a9735628c85a8, type: 3}
+  - {fileID: 21300000, guid: 3f95a1c347a4947458f7d97b9b956378, type: 3}
+  - {fileID: 21300000, guid: ef0cd414d9ffcc84fb99425a9919809c, type: 3}
+  - {fileID: 21300000, guid: b026f7647db4eba4ca024a84e0f2d85b, type: 3}
+  - {fileID: 21300000, guid: 1249fef4af3380b408f50fe010005313, type: 3}
+  - {fileID: 21300000, guid: 6f846e9599e92f7429adf76186499c8d, type: 3}
+  - {fileID: 21300000, guid: b81c4b267d617c84abf50384bc8831f4, type: 3}
+  - {fileID: 21300000, guid: 07173d07bbdcbaa4fb827f1874467526, type: 3}
+  - {fileID: 21300000, guid: 59f991271a8aba740bc6219dc6925e08, type: 3}
+  - {fileID: 21300000, guid: 3da9f0e74a9786d4fb018f5fb1607efd, type: 3}
+  - {fileID: 21300000, guid: 950fe15854d7fa149b741900073bd589, type: 3}
+  - {fileID: 21300000, guid: d49a0fa8e375d8b4d8d81c7994c5064e, type: 3}
+  - {fileID: 21300000, guid: 5de101c85457eef43a163e037dafb5d8, type: 3}
+  - {fileID: 21300000, guid: 82b8f5e8da5593a43b60106854b7968b, type: 3}
+  - {fileID: 21300000, guid: a5be825a358b4e64faa00c0295fb70e2, type: 3}
+  - {fileID: 21300000, guid: 04b43dec01993db4f98f034415644460, type: 3}
+  - {fileID: 21300000, guid: d4f70bed57a7c41489806c4ef691c7a5, type: 3}
+  - {fileID: 21300000, guid: 0fe2a71eef7e8934b804c25c496b6531, type: 3}
+  - {fileID: 21300000, guid: 4960f93e4d8222749aa8ca18799d7aae, type: 3}
+  - {fileID: 21300000, guid: 555acfbeb9b0d6240bfce5e5d02164d1, type: 3}
+  - {fileID: 21300000, guid: b32502fe58808914fbfe0a361903edb0, type: 3}
+  - {fileID: 21300000, guid: 1c5b0caf6d5b9e346a244d601edf0e2e, type: 3}
+  - {fileID: 21300000, guid: efe72bbf498b55b4e89e2cb245d87d5a, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - main_img_pvp
+  - main_ico_character
+  - pass
+  - icon_setting
+  - main_ico_explore
+  - botmaincharacter
+  - main_ico_paiqian
+  - main_signin_btn
+  - main_img_chatfribg
+  - botPawn
+  - botcollect
+  - world_ico_main
+  - main_img_dungeon
+  - main_img_gameplaytitlebg
+  - botGuild
+  - main_ico_set
+  - main_ico_collect
+  - botbtnBG
+  - main_ico_jiban
+  - main_img_pray
+  - main_ico_bag
+  - main_img_iconbg
+  - main_ico_fri
+  - main_img_exchangebg
+  - botshop
+  - main_ico_zhujue
+  - merchandiseBG
+  - main_img_worldstoryprogressbg
+  - world_ico_changechar
+  - icon_email
+  - botBag
+  - campaign2
+  - main_img_world
+  - main_ico_exchange
+  m_RenderDataMap: {}
+  m_Tag: Main
+  m_IsVariant: 0

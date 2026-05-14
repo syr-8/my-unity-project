@@ -1,0 +1,35 @@
+ManifestFileVersion: 0
+CRC: 1615992123
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 773a729ea23f6a152dfbaacbe0954e16
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 4a861279e1322c8bd82d5f7235e1429f
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6b34aa6704060a149a239ca7c42fe4fc, type: 3}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- "Assets/GameData/Modle/\u5200\u5BA2/Materials/Daoke_M_Body.tga"
+- Assets/GameData/Prefabs/Effect/CFX3_LightGlow_A_Air (Orange).prefab
+- "Assets/GameData/Modle/\u5200\u5BA2/Materials/Daoke_M_Body.mat"
+Dependencies: []
